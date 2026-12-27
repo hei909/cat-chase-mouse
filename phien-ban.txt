@@ -1,0 +1,7 @@
+version=1.0.0
+url=https://raw.githubusercontent.com/hei909/cat-chase-mouse/main/tai-ve/CatChaseMouse-Setup-1.0.0.exe
+sha256=af079a347d80248c3e9ad7c916f260e9bf71248bf0d13e153944f583f6e26b66
+size=725331
+note=22 trò quậy đánh thức con chuột
+note=17 màu lông, có 10 màu sặc sỡ
+note=Bảng cài đặt có sân khấu xem trước
