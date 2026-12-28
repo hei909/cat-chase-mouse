@@ -1,7 +1,8 @@
-version=1.0.0
-url=https://raw.githubusercontent.com/hei909/cat-chase-mouse/main/tai-ve/CatChaseMouse-Setup-1.0.0.exe
-sha256=af079a347d80248c3e9ad7c916f260e9bf71248bf0d13e153944f583f6e26b66
-size=725331
-note=22 trò quậy đánh thức con chuột
-note=17 màu lông, có 10 màu sặc sỡ
-note=Bảng cài đặt có sân khấu xem trước
+version=1.2.1
+url=https://raw.githubusercontent.com/hei909/cat-chase-mouse/main/tai-ve/CatChaseMouse-Setup-1.2.1.exe
+sha256=8f0843f887397e48facc5df86ff5a97e57624bd9e928dfcdab340679951ce81f
+size=887615
+note=Đủ 12 con giáp, con nào cũng có tiếng kêu riêng
+note=7 trò yêu nhau: cầu hôn, đám cưới, sinh con...
+note=7 trò đuổi nhau: ném dép, cầm chảo gõ đầu...
+note=Hai ô tích: dùng một con, dùng cặp đôi, hoặc cả hai

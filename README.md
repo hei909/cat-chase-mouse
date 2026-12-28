@@ -1,6 +1,6 @@
 # cat chase MOUSE
 
-Chú mèo sống trên màn hình Windows. Bình thường mèo ngủ trong chuồng; chuột đứng yên vài giây là mèo ra đập tay, nhào lộn, đánh trống, lái xe... cho con chuột tỉnh dậy. Bạn vừa di chuột là mèo biến về chuồng ngủ.
+Con vật cưng sống trên màn hình Windows, đủ 12 con giáp cho bạn chọn. Bình thường nó ngủ trong chuồng; chuột đứng yên vài giây là nó ra đập tay, nhào lộn, đánh trống, lái xe... cho con chuột tỉnh dậy. Bạn vừa di chuột là nó biến về chuồng ngủ.
 
 ## Tải về
 
@@ -10,23 +10,32 @@ Chú mèo sống trên màn hình Windows. Bình thường mèo ngủ trong chu�
 2. Chạy `CatChaseMouse-Setup.exe`.
 3. File chưa có chữ ký số nên Windows có thể hiện bảng cảnh báo: bấm **More info** (Thông tin thêm) rồi **Run anyway** (Vẫn chạy).
 
-## Mèo làm được gì
+## Có gì trong app
 
-- 22 trò quậy, bật tắt từng trò theo ý thích
-- 17 màu lông, trong đó có cầu vồng, thiên hà, LED chạy màu, dưa hấu, phượng hoàng lửa...
-- 8 màu chuồng, chỉnh được kích thước mèo, thời gian chờ, tốc độ diễn, âm lượng
+- 12 con giáp: chuột, trâu, hổ, mèo, rồng, rắn, ngựa, dê, khỉ, gà, chó, lợn, mỗi con có tiếng kêu và mái chuồng riêng
+- 22 trò đơn và 14 trò cặp, bật tắt từng trò theo ý thích
+- Trò cặp tự chọn đôi: yêu nhau thì tặng hoa, cầu hôn, khiêu vũ, cưới hỏi, sinh con; đuổi nhau thì cắn đuôi, ném dép, cầm chảo gõ đầu, đấm bốc
+- Hai ô tích chọn ai ra diễn: chỉ một con, chỉ cặp đôi, hoặc cả hai
+- 51 màu tự nhiên và 10 màu sặc sỡ dùng chung: cầu vồng, thiên hà, LED chạy màu, dưa hấu, phượng hoàng lửa...
+- 8 màu chuồng, chỉnh được kích thước, thời gian chờ, tốc độ diễn, âm lượng
 - Các chế độ: nhắc nhở, đuổi theo chuột, thong thả trên màn hình, ở trong chuồng
 
-![22 trò quậy của mèo](anh/cac-tro.png)
+![12 con giáp](anh/12-con-giap.png)
+
+![14 trò cặp](anh/14-tro-cap.png)
+
+![22 trò quậy](anh/cac-tro.png)
 
 ## Bảng cài đặt
 
-Bấm chuột trái vào biểu tượng mèo ở khay hệ thống (góc dưới bên phải màn hình). Mọi thay đổi hiện ngay trên sân khấu bên phải, bấm **Áp dụng** mới lưu.
+Bấm chuột trái vào biểu tượng con vật ở khay hệ thống (góc dưới bên phải màn hình). Mọi thay đổi hiện ngay trên sân khấu bên phải, bấm **Áp dụng** mới lưu.
 
 ![Bảng cài đặt](anh/bang-cai-dat.png)
 
+![Chọn cặp đôi](anh/bang-cap-doi.png)
+
 ## Nâng cấp
 
-App tự kiểm tra bản mới trong kho này và hỏi bạn có muốn nâng cấp không. Bấm **Có, nâng cấp** là app tự tải, kiểm mã SHA-256, cài đè và mở lại; tên mèo và cài đặt vẫn giữ nguyên. Tắt được trong bảng cài đặt, mục Hệ thống, nâng cấp.
+App tự kiểm tra bản mới trong kho này và hỏi bạn có muốn nâng cấp không. Bấm **Có, nâng cấp** là app tự tải, kiểm mã SHA-256, cài đè và mở lại; tên và cài đặt vẫn giữ nguyên. Tắt được trong bảng cài đặt, mục Hệ thống, nâng cấp.
 
 App chỉ kết nối tới GitHub để đọc file `phien-ban.txt` và tải bộ cài, không gửi thông tin nào của bạn đi.
