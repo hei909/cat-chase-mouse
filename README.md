@@ -16,15 +16,29 @@ Con vật cưng sống trên màn hình Windows, đủ 12 con giáp cho bạn ch
 - 22 trò đơn và 14 trò cặp, bật tắt từng trò theo ý thích
 - Trò cặp tự chọn đôi: yêu nhau thì tặng hoa, cầu hôn, khiêu vũ, cưới hỏi, sinh con; đuổi nhau thì cắn đuôi, ném dép, cầm chảo gõ đầu, đấm bốc
 - Hai ô tích chọn ai ra diễn: chỉ một con, chỉ cặp đôi, hoặc cả hai
+- **Khuân file trên desktop** (mục riêng): chuột đứng yên thì con vật bạn chọn ra bê từng thư mục, PDF, file khác ném sang ô trống; chuột động là mọi file về đúng chỗ cũ
 - 51 màu tự nhiên và 10 màu sặc sỡ dùng chung: cầu vồng, thiên hà, LED chạy màu, dưa hấu, phượng hoàng lửa...
 - 8 màu chuồng, chỉnh được kích thước, thời gian chờ, tốc độ diễn, âm lượng
-- Các chế độ: nhắc nhở, đuổi theo chuột, thong thả trên màn hình, ở trong chuồng
+- Các chế độ: nhắc nhở, đuổi theo chuột, thong thả trên màn hình, ở trong chuồng, khuân file
 
 ![12 con giáp](anh/12-con-giap.png)
 
 ![14 trò cặp](anh/14-tro-cap.png)
 
 ![22 trò quậy](anh/cac-tro.png)
+
+## Khuân file trên desktop
+
+Mở bảng cài đặt, vào mục **Khuân file**, gạt **Bật khuân file** rồi bấm **Áp dụng**. Chuột đứng yên vài giây là con vật ra đội đầu, cõng, đẩy hoặc kéo dây từng file rồi ném sang chỗ khác.
+
+- Chỉ đổi chỗ biểu tượng trên desktop: không mở, không xoá, không chuyển file sang thư mục khác.
+- File luôn rơi vào ô trống, không đè lên nhau.
+- Chuột động là mọi file quay về chỗ cũ. Tắt công tắc này thì file nằm lại chỗ mới, và có nút **Trả file về chỗ cũ**.
+- Nếu Windows đang bật "Tự động sắp xếp biểu tượng" thì tắt đi mới dùng được; trong mục này có nút tắt sẵn.
+
+![12 con giáp khuân file](anh/khuan-file.png)
+
+![Mục Khuân file](anh/bang-khuan-file.png)
 
 ## Bảng cài đặt
 

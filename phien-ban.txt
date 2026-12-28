@@ -1,8 +1,8 @@
-version=1.2.1
-url=https://raw.githubusercontent.com/hei909/cat-chase-mouse/main/tai-ve/CatChaseMouse-Setup-1.2.1.exe
-sha256=8f0843f887397e48facc5df86ff5a97e57624bd9e928dfcdab340679951ce81f
-size=887615
-note=Đủ 12 con giáp, con nào cũng có tiếng kêu riêng
-note=7 trò yêu nhau: cầu hôn, đám cưới, sinh con...
-note=7 trò đuổi nhau: ném dép, cầm chảo gõ đầu...
-note=Hai ô tích: dùng một con, dùng cặp đôi, hoặc cả hai
+version=1.3.1
+url=https://raw.githubusercontent.com/hei909/cat-chase-mouse/main/tai-ve/CatChaseMouse-Setup-1.3.1.exe
+sha256=9c4c7b9b3519cf375c14702a4eeafdaf1900e1b0d3428a42307ae25d99074385
+size=960059
+note=Mới: con vật khuân file trên desktop
+note=Chọn được cả 12 con giáp đi khuân
+note=File không đè nhau, không bị xoá
+note=Chuột động là file về đúng chỗ cũ
