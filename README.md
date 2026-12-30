@@ -16,6 +16,7 @@ Con vật cưng sống trên màn hình Windows, đủ 12 con giáp cho bạn ch
 - 22 trò đơn và 14 trò cặp, bật tắt từng trò theo ý thích
 - Trò cặp tự chọn đôi: yêu nhau thì tặng hoa, cầu hôn, khiêu vũ, cưới hỏi, sinh con; đuổi nhau thì cắn đuôi, ném dép, cầm chảo gõ đầu, đấm bốc
 - Hai ô tích chọn ai ra diễn: chỉ một con, chỉ cặp đôi, hoặc cả hai
+- **12 trò phá màn hình** (mục riêng): đốt cửa sổ rồi kéo vòi ra chữa cháy, đóng băng, búa đập vỡ, kiếm chém đứt, vò như giấy, hố đen nuốt, vẽ bậy, gặm như bánh, treo lủng lẳng, sấy tan chảy, bóng bay kéo lên, xả nước ngập; chuột động là cửa sổ trở lại như ban đầu
 - **Khuân file trên desktop** (mục riêng): chuột đứng yên thì con vật bạn chọn ra bê từng thư mục, PDF, file khác ném sang ô trống; chuột động là mọi file về đúng chỗ cũ
 - 51 màu tự nhiên và 10 màu sặc sỡ dùng chung: cầu vồng, thiên hà, LED chạy màu, dưa hấu, phượng hoàng lửa...
 - 8 màu chuồng, chỉnh được kích thước, thời gian chờ, tốc độ diễn, âm lượng
@@ -26,6 +27,19 @@ Con vật cưng sống trên màn hình Windows, đủ 12 con giáp cho bạn ch
 ![14 trò cặp](anh/14-tro-cap.png)
 
 ![22 trò quậy](anh/cac-tro.png)
+
+## Phá màn hình
+
+Khi chuột đứng yên, con vật ra phá cửa sổ đang mở. Di chuột, bấm chuột hoặc gõ phím là mọi thứ trở lại như ban đầu.
+
+- App chỉ phá tấm hình chụp cửa sổ rồi phủ lên trên: cửa sổ thật vẫn nằm nguyên bên dưới, không bị đóng, không đụng tới file.
+- Hình chụp chỉ nằm trong bộ nhớ lúc diễn, không lưu ra đĩa và không gửi đi đâu.
+- Bật tắt từng trò, chọn phá ngẫu nhiên, cửa sổ ở con trỏ hay cả màn hình, và chọn bao lâu ra một lần.
+- Cần yên tĩnh lúc xem phim hay đọc tài liệu thì bật **Yên lặng** ở biểu tượng khay.
+
+![12 trò phá màn hình](anh/pha-man-hinh.png)
+
+![Mục Phá màn hình](anh/bang-pha-man-hinh.png)
 
 ## Khuân file trên desktop
 
